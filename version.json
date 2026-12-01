@@ -1,15 +1,16 @@
 {
-  "versionName": "1.3.1",
-  "versionCode": 23,
-  "build": "CBZK-023",
+  "versionName": "1.3.0",
+  "versionCode": 22,
+  "build": "CBZK-022",
   "releaseDate": "2026-12-01",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.3.1/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.3.0/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Dyktowanie w polach tekstowych dopisuje treść, nie usuwa wcześniejszego wpisu.",
-    "Uwagi emitora: kolejna wypowiedź trafia do nowej linii.",
-    "Pola liczbowe, numery próbek, godziny i współrzędne GPS nadal zastępują pojedynczą wartość.",
-    "Anulowanie lub pusty wynik dyktowania nie zmienia danych; zachowano dotychczasową kontrolę liczb.",
-    "Bez zmian formatu zapisu, obliczeń, wyglądu i udostępniania TXT."
+    "Kompaktowy formularz próbek bez osobnych nagłówków prędkości i objętości.",
+    "Pola Gazomierz START i STOP z dyktowaniem i zapisem odczytów.",
+    "Automatyczna objętość STOP − START w m³, z zachowaniem ręcznego wpisywania bez kompletu odczytów.",
+    "Jednolity wygląd pól gazomierza, czasu poboru i mas oraz zielonych wyników.",
+    "Nowe odczyty gazomierza w podglądzie próbek i raportach TXT, tylko gdy wypełnione.",
+    "Zachowanie dotychczasowych danych, udostępniania i aktualizatora; bez zmian szyfrowania."
   ],
   "mandatory": false
 }
