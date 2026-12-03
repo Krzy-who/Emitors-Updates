@@ -1,15 +1,14 @@
 {
-  "versionName": "1.4.1",
-  "versionCode": 25,
-  "build": "CBZK-025",
+  "versionName": "1.4.2",
+  "versionCode": 26,
+  "build": "CBZK-026",
   "releaseDate": "2026-12-03",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.4.1/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.4.2/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Uporządkowany formularz próbki z osobnymi sekcjami i motywem z ustawień.",
-    "Gazomierz: stan początkowy i końcowy w m³, automatyczna różnica.",
-    "Automatyczna średnia prędkość poboru z odczytów gazomierza i czasu; l/h lub m³/h.",
-    "Jednolite pola, krótsze etykiety, czas trwania poboru i przyciski Teraz.",
-    "Zachowane ręczne wprowadzanie prędkości i objętości przy braku kompletu danych."
+    "Kompaktowy formularz próbki, pływające etykiety, mikrofony po prawej.",
+    "Wyniki gazomierza, czasu i masy w nagłówkach sekcji.",
+    "Przeliczanie czasu i prędkości podczas ręcznej edycji, obsługa H:mm, HH:mm, HHmm i HH.mm.",
+    "Bez zmian aktualizatora, modelu danych i pozostałych ekranów."
   ],
   "mandatory": false
 }
