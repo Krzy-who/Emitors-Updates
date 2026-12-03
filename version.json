@@ -2,8 +2,8 @@
   "versionName": "1.4.1",
   "versionCode": 25,
   "build": "CBZK-025",
-  "releaseDate": "2026-12-02",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/1.4.1/app-release.apk",
+  "releaseDate": "2026-12-03",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.4.1/Emitors_by_Krzy-Who.apk",
   "changelog": [
     "Uporządkowany formularz próbki z osobnymi sekcjami i motywem z ustawień.",
     "Gazomierz: stan początkowy i końcowy w m³, automatyczna różnica.",
