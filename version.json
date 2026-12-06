@@ -1,14 +1,14 @@
 {
-  "versionName": "1.5.0",
-  "versionCode": 27,
-  "build": "CBZK-027",
-  "releaseDate": "2026-12-05",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.5.0/Emitors_by_Krzy-Who.apk",
+  "versionName": "1.5.1",
+  "versionCode": 28,
+  "build": "CBZK-028",
+  "releaseDate": "2026-12-06",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.5.1/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Nowa zakładka Narzędzia na dolnym pasku.",
-    "Kalkulator tlenków: sześć gazów, dane i wyniki obok siebie.",
-    "Warunki rzeczywiste, normalne i umowne oraz robocze korekty wilgotności i O₂.",
-    "Bez zmian aktualizatora i zapisu pomiarów."
+    "Korekta O₂: Bez korekty (domyślnie), 3%, 6%, 11% lub 15%; O₂ zmierzone wpisywane ręcznie.",
+    "Korekta wilgotności pod korektą O₂; domyślnie wyłączona, H₂O w g/m³ lub % obj.",
+    "Natychmiastowe przeliczanie wyników po zmianie parametrów; bez przycisku Oblicz.",
+    "Bez zmian aktualizatora, zapisu pomiarów i innych formularzy."
   ],
   "mandatory": false
 }
