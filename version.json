@@ -1,16 +1,15 @@
 {
-  "versionName": "1.5.2",
-  "versionCode": 29,
-  "build": "CBZK-029",
-  "releaseDate": "2026-12-06",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.5.2/Emitors_by_Krzy-Who.apk",
+  "versionName": "1.5.3",
+  "versionCode": 30,
+  "build": "CBZK-030",
+  "releaseDate": "2026-12-07",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.5.3/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Dodatkowy Wyczyść i dwukierunkowa temperatura °C/K.",
-    "Pabs z Patm i Pst, ręczny Pabs oznacza nieużywane odczyty na czerwono.",
-    "Pobierz ze zlecenia: wybór emitora i import warunków oraz tlenków.",
-    "NO₂ i NOₓ w danych emitora; zapis, odczyt, TXT i wymiana danych.",
-    "Dodatkowy przycisk Zapisz w nagłówku Tlenki.",
-    "Automatyczna nazwa APK w Gradle (zależna od AGP)."
+    "Ręcznie lub głosowo wprowadzone prędkość i objętość nie są nadpisywane przez automat.",
+    "Automatyczne obliczanie objętości z prędkości i czasu, niezależny odczyt gazomierza.",
+    "Przycisk Wyczyść przy każdej ręcznej wartości; tryb zapisany w JSON.",
+    "Numer próbki: natywna klawiatura alfanumeryczna bez dodatkowego przełącznika.",
+    "Etykiety unoszone na ramce z własnym obramowaniem i tłem pola, zgodnie z motywem."
   ],
   "mandatory": false
 }
