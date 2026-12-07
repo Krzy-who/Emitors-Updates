@@ -1,14 +1,14 @@
 {
-  "versionName": "1.5.4",
-  "versionCode": 31,
-  "build": "CBZK-031",
+  "versionName": "1.5.5",
+  "versionCode": 32,
+  "build": "CBZK-032",
   "releaseDate": "2026-12-07",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.5.4/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.5.5/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Kalkulator: równa wysokość pól, obramowane etykiety, mikrofony 18 dp.",
-    "Korekta O₂ i wilgotności przed danymi pomiarowymi.",
-    "Numer próbki: klawiatura tekstowa bez autokorekty; natywne przełączanie cyfr i liter.",
-    "Import ze zlecenia, obliczenia i aktualizator bez zmian."
+    "Okno aktualizacji: przewijana lista „Co nowego?”.",
+    "Pasek postępu i procent pobierania widoczne niezależnie od długości listy zmian.",
+    "Przyciski pozostają na dole okna.",
+    "Mechanizm pobierania, weryfikacji i instalacji APK bez zmian."
   ],
   "mandatory": false
 }
