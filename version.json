@@ -1,14 +1,14 @@
 {
-  "versionName": "1.6.0",
-  "versionCode": 33,
-  "build": "CBZK-033",
+  "versionName": "1.6.1",
+  "versionCode": 34,
+  "build": "CBZK-034",
   "releaseDate": "2026-12-08",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.6.0/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.6.1/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Nowe narzędzie Ścieki: katalog próbników i zdjęć.",
-    "Niezależny import XLSX i ZIP; powiązania nazw i separator +.",
-    "Wyszukiwanie po parametrze i kodzie IMS, wielokrotny wybór, lista offline.",
-    "Dotychczasowe funkcje i aktualizator bez zmian."
+    "Ścieki: tworzenie nazwanych zestawów próbników.",
+    "Zapis i ponowne otwieranie niezależnych zestawów, edycja wyboru.",
+    "Zachowanie poprzedniego wyboru i kodów po aktualizacji baz.",
+    "Import baz i aktualizator bez zmian."
   ],
   "mandatory": false
 }
