@@ -1,14 +1,14 @@
 {
-  "versionName": "1.5.5",
-  "versionCode": 32,
-  "build": "CBZK-032",
-  "releaseDate": "2026-12-07",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.5.5/Emitors_by_Krzy-Who.apk",
+  "versionName": "1.6.0",
+  "versionCode": 33,
+  "build": "CBZK-033",
+  "releaseDate": "2026-12-08",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.6.0/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Okno aktualizacji: przewijana lista „Co nowego?”.",
-    "Pasek postępu i procent pobierania widoczne niezależnie od długości listy zmian.",
-    "Przyciski pozostają na dole okna.",
-    "Mechanizm pobierania, weryfikacji i instalacji APK bez zmian."
+    "Nowe narzędzie Ścieki: katalog próbników i zdjęć.",
+    "Niezależny import XLSX i ZIP; powiązania nazw i separator +.",
+    "Wyszukiwanie po parametrze i kodzie IMS, wielokrotny wybór, lista offline.",
+    "Dotychczasowe funkcje i aktualizator bez zmian."
   ],
   "mandatory": false
 }
