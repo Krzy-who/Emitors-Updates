@@ -1,14 +1,12 @@
 {
-  "versionName": "1.6.2",
-  "versionCode": 35,
-  "build": "CBZK-035",
+  "versionName": "1.6.3",
+  "versionCode": 36,
+  "build": "CBZK-036",
   "releaseDate": "2026-12-09",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.6.2/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.6.3/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Ścieki: numer zestawu F/xxx/RR, osobna nazwa i klawiatura numeryczna.",
-    "Pełnoekranowy wybór próbników, miniaturki, okrągłe selektory i informacja o brakach zdjęć.",
-    "W zapisanym zestawie: parametr, kod IMS i opis pojemnika nad zdjęciami.",
-    "Adnotacja Under Construction przy module Ścieki."
+    "Ścieki: ikona kosza i potwierdzenie usunięcia zestawu.",
+    "Liczba próbek zamiast liczby parametrów."
   ],
   "mandatory": false
 }
