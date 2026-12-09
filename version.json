@@ -1,12 +1,13 @@
 {
-  "versionName": "1.6.3",
-  "versionCode": 36,
-  "build": "CBZK-036",
+  "versionName": "1.6.4",
+  "versionCode": 37,
+  "build": "CBZK-037",
   "releaseDate": "2026-12-09",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.6.3/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.6.4/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Ścieki: ikona kosza i potwierdzenie usunięcia zestawu.",
-    "Liczba próbek zamiast liczby parametrów."
+    "Ścieki: zwijana sekcja Baza danych na dole.",
+    "Pobieranie obu baz z Dysku Google bez porównywania wersji.",
+    "Osobne daty ostatniego udanego pobrania; import ręczny zachowany."
   ],
   "mandatory": false
 }
