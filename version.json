@@ -1,15 +1,13 @@
 {
-  "versionName": "1.6.5",
-  "versionCode": 38,
-  "build": "CBZK-038",
+  "versionName": "1.6.6",
+  "versionCode": 39,
+  "build": "CBZK-039",
   "releaseDate": "2026-12-10",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.6.5/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v1.6.6/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Kompaktowa lista emitorów: nagłówek otwiera edycję.",
-    "Próbki: jasne obramowane karty i nagłówki sekcji.",
-    "Wyszukiwanie zakładów po nazwie lub numerze zlecenia.",
-    "Jednolite ikony dolnej nawigacji.",
-    "Adres, osoba kontaktowa i telefon; otwieranie mapy i dialera."
+    "Pełne nazwy zakładów i emitorów bez wielokropków.",
+    "Kompaktowe przyciski Tlenki i Próbki.",
+    "Licznik uzupełnionych pól tlenków od 0/7 do 7/7; zero jest wartością."
   ],
   "mandatory": false
 }
