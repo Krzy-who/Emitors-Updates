@@ -5,10 +5,9 @@
   "releaseDate": "2026-12-12",
   "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.0.0/Emitors_by_Krzy-Who.apk",
   "changelog": [
-	"Nowy wygląd, nowe możliwości ..."
-	"Nowy pulpit: sześć modułów, układ pionowy i poziomy.",
-    "Nowy Przewodnik pobierania próbek — Under construction.",
-    "Poprawka tła etykiet wyników kalkulatora - poprawka z poprzedniej wersji"
+    "Nowy pulpit: sześć modułów, układ pionowy i poziomy.",
+    "Przewodnik pobierania próbek — Under construction.",
+    "Poprawka tła etykiet wyników kalkulatora."
   ],
   "mandatory": false
 }
