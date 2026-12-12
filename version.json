@@ -1,14 +1,13 @@
 {
-  "versionName": "2.0.1",
-  "versionCode": 43,
-  "build": "CBZK-043",
+  "versionName": "2.0.2",
+  "versionCode": 44,
+  "build": "CBZK-044",
   "releaseDate": "2026-12-12",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.0.1/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.0.2/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Ścieki: zakłady, punkty poboru, próbniki.",
-    "Identyfikator studzienki, GPS, uwagi, data i średniodobowa.",
-    "Jednorazowy reset prototypowych zestawów Ścieków."
-    "I tu się zgadzamy."
+    "Ścieki: zakłady, punkty poboru i niezależne zestawy próbników.",
+    "Identyfikator studzienki, GPS, uwagi, data pobrania i opcja Średniodobowa.",
+    "Zachowana baza kodów IMS i zdjęć próbników."
   ],
   "mandatory": false
 }
