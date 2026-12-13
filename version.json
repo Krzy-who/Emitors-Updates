@@ -1,13 +1,13 @@
 {
-  "versionName": "2.0.2",
-  "versionCode": 44,
-  "build": "CBZK-044",
-  "releaseDate": "2026-12-12",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.0.2/Emitors_by_Krzy-Who.apk",
+  "versionName": "2.0.3",
+  "versionCode": 45,
+  "build": "CBZK-045",
+  "releaseDate": "2026-12-13",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.0.3/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Ścieki: zakłady, punkty poboru i niezależne zestawy próbników.",
-    "Identyfikator studzienki, GPS, uwagi, data pobrania i opcja Średniodobowa.",
-    "Zachowana baza kodów IMS i zdjęć próbników."
+    "Ścieki: spójny wygląd list zakładów i punktów poboru z Emisją.",
+    "Gradientowe karty i przyciski, kompaktowe odstępy, zachowane motywy.",
+    "Bez zmian logiki zapisu i bazy próbników."
   ],
   "mandatory": false
 }
