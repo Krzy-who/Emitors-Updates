@@ -1,13 +1,13 @@
 {
-  "versionName": "2.0.4",
-  "versionCode": 46,
-  "build": "CBZK-046",
+  "versionName": "2.0.5",
+  "versionCode": 47,
+  "build": "CBZK-047",
   "releaseDate": "2026-12-13",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.0.4/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.0.5/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Kompaktowe próbniki i nagłówek punktu poboru.",
-    "Daty poboru i zakres średniodobowy; GPS i Pulpit.",
-    "Kalkulator tlenków: kompaktowe pola i domyślne warunki normalne."
+    "Powrót i Pulpit w jednym rzędzie.",
+    "Oddział Bielsko/Kraków w ustawieniach i formularzu zakładu Ścieków.",
+    "Tło formularzy zakładu zgodne z motywem."
   ],
   "mandatory": false
 }
