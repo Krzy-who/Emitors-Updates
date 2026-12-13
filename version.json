@@ -1,13 +1,12 @@
 {
-  "versionName": "2.1.1",
-  "versionCode": 49,
-  "build": "CBZK-049",
+  "versionName": "2.1.2",
+  "versionCode": 50,
+  "build": "CBZK-050",
   "releaseDate": "2026-12-13",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.1.1/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.1.2/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Usunięcie oznaczenia „W budowie” z kafelka Ścieki.",
-    "Pełne numery punktów poboru we wszystkich ekranach Ścieków; w Zestawieniu tylko numer.",
-    "Ikona edycji zakładu obok nagłówka zamiast osobnego przycisku."
+    "Informacja o wspólnym próbniku dla kodów W-BOD5-CODCR/LOCAL i W-TSS-GR_PL na tym samym punkcie poboru.",
+    "Korekta liczby wymaganych próbników w Zestawieniu i karcie przekazania ALS; oba kody IMS pozostają na karcie."
   ],
   "mandatory": false
 }
