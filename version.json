@@ -1,13 +1,15 @@
 {
-  "versionName": "2.0.5",
-  "versionCode": 47,
-  "build": "CBZK-047",
+  "versionName": "2.1.0",
+  "versionCode": 48,
+  "build": "CBZK-048",
   "releaseDate": "2026-12-13",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.0.5/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.1.0/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Powrót i Pulpit w jednym rzędzie.",
-    "Oddział Bielsko/Kraków w ustawieniach i formularzu zakładu Ścieków.",
-    "Tło formularzy zakładu zgodne z motywem."
+    "Automatyczne generowanie karty przekazania do ALS",
+    "Zestawienie punktów poboru, matryca kodów IMS i kontrola pojemności karty.",
+    "Udostępnianie XLSX bez archiwizowania kart w telefonie.",
+    "Wzór karty przekazania ALS – import i pobieranie z Dysku Google.",
+    "Data ostatniego wygenerowania karty dla każdego zakładu."
   ],
   "mandatory": false
 }
