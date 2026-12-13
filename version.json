@@ -1,13 +1,13 @@
 {
-  "versionName": "2.0.3",
-  "versionCode": 45,
-  "build": "CBZK-045",
+  "versionName": "2.0.4",
+  "versionCode": 46,
+  "build": "CBZK-046",
   "releaseDate": "2026-12-13",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.0.3/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.0.4/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Ścieki: spójny wygląd list zakładów i punktów poboru z Emisją.",
-    "Gradientowe karty i przyciski, kompaktowe odstępy, zachowane motywy.",
-    "Bez zmian logiki zapisu i bazy próbników."
+    "Kompaktowe próbniki i nagłówek punktu poboru.",
+    "Daty poboru i zakres średniodobowy; GPS i Pulpit.",
+    "Kalkulator tlenków: kompaktowe pola i domyślne warunki normalne."
   ],
   "mandatory": false
 }
