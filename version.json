@@ -1,13 +1,13 @@
 {
-  "versionName": "2.2.2",
-  "versionCode": 53,
-  "build": "CBZK-053",
+  "versionName": "2.2.3",
+  "versionCode": 54,
+  "build": "CBZK-054",
   "releaseDate": "2026-12-15",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.2.2/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.2.3/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Kompaktowa wyszukiwarka emitorów po nazwie i opisie.",
-    "Stały nagłówek danych emitora: szybki wybór emitora, próbki i zdjęcia.",
-    "Automatyczny zapis danych przed przełączeniem na inny emitor."
+    "Przewodnik pobierania próbek – technika analizy indywidualnie dla każdego wyniku zamiast numeru CAS.",
+    "Kompaktowy nagłówek przewodnika z ikoną bazy danych.",
+    "Czytelniejsze wyniki: poziome kreski między polami i pogrubione wartości."
   ],
   "mandatory": false
 }
