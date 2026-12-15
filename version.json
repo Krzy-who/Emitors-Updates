@@ -1,13 +1,13 @@
 {
-  "versionName": "2.2.3",
-  "versionCode": 54,
-  "build": "CBZK-054",
+  "versionName": "2.2.4",
+  "versionCode": 55,
+  "build": "CBZK-055",
   "releaseDate": "2026-12-15",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.2.3/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.2.4/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Przewodnik pobierania próbek – technika analizy indywidualnie dla każdego wyniku zamiast numeru CAS.",
-    "Kompaktowy nagłówek przewodnika z ikoną bazy danych.",
-    "Czytelniejsze wyniki: poziome kreski między polami i pogrubione wartości."
+    "Przewodnik pobierania próbek – rozwijane karty wyników, domyślnie zwinięte.",
+    "Technika analizy widoczna przy każdym nagłówku, również przed rozwinięciem karty.",
+    "Pogrubienie wyłącznie nazwy badanej cechy; pozostałe pola zwykłą czcionką."
   ],
   "mandatory": false
 }
