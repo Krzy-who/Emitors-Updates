@@ -1,15 +1,13 @@
 {
-  "versionName": "2.2.1",
-  "versionCode": 52,
-  "build": "CBZK-052",
+  "versionName": "2.2.2",
+  "versionCode": 53,
+  "build": "CBZK-053",
   "releaseDate": "2026-12-15",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.2.1/Emitors_by_Krzy-Who.apk",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.2.2/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Zdjęcia emitorów – aparat, wiele zdjęć, podgląd i automatyczne nazwy.",
-    "Raport zakładu ZIP: raport TXT z danymi kontaktowymi i zdjęcia emitorów.",
-    "Kompaktowy nagłówek zakładu, e-mail oraz wyszukiwanie emitorów po nazwie lub opisie.",
-    "Zwolnij miejsce – bezpieczne usuwanie zdjęć aplikacji po dwóch potwierdzeniach.",
-    "Ścieki – usunięcie powtórzonego komunikatu o wspólnym próbniku z nagłówka punktu."
+    "Kompaktowa wyszukiwarka emitorów po nazwie i opisie.",
+    "Stały nagłówek danych emitora: szybki wybór emitora, próbki i zdjęcia.",
+    "Automatyczny zapis danych przed przełączeniem na inny emitor."
   ],
   "mandatory": false
 }
