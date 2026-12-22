@@ -1,16 +1,17 @@
 {
-  "versionName": "2.2.5",
-  "versionCode": 56,
-  "build": "CBZK-056",
-  "releaseDate": "2026-12-18",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.2.5/Emitors_by_Krzy-Who.apk",
+  "versionName": "2.2.6",
+  "versionCode": 57,
+  "build": "CBZK-057",
+  "releaseDate": "2026-12-22",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.2.6/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Wilgotność emitora (g/m³ lub %) z dyktowaniem i zapisem w raporcie TXT.",
-    "E-Mail użytkownika w ustawieniach i przy pierwszym uruchomieniu.",
-    "Karta przekazania ALS – E-Mail w AX13 i Zestawieniu; brak adresu blokuje generowanie.",
-    "Pływające, okrągłe przyciski dodawania elementów.",
-    "Ścieki – nagłówki Punkty poboru i Próbniki oraz ukrycie opisów bez kasowania danych.",
-    "Przycisk Generuj kartę terenową – funkcja w budowie."
+    "Automatyczna aktualizacja Przewodnika pobierania próbek z Dysku Google.",
+    "Informacje o możliwości wspólnego poboru związków (kolumna M).",
+    "Czytelniejsza wyszukiwarka i skróty technik analizy.",
+    "Kompaktowy ekran danych emitora.",
+    "Grubość ścianki i automatyczne obliczanie średnicy wewnętrznej.",
+    "Ankieta dotycząca króćców pomiarowych wraz z uwagami.",
+    "Powiększanie zdjęć do 12×."
   ],
   "mandatory": false
 }
