@@ -1,17 +1,12 @@
 {
-  "versionName": "2.2.6",
-  "versionCode": 57,
-  "build": "CBZK-057",
-  "releaseDate": "2026-12-22",
-  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.2.6/Emitors_by_Krzy-Who.apk",
+  "versionName": "2.2.14",
+  "versionCode": 65,
+  "build": "CBZK-065",
+  "releaseDate": "2026-12-30",
+  "apkUrl": "https://github.com/Krzy-who/Emitors-Updates/releases/download/v2.2.14/Emitors_by_Krzy-Who.apk",
   "changelog": [
-    "Automatyczna aktualizacja Przewodnika pobierania próbek z Dysku Google.",
-    "Informacje o możliwości wspólnego poboru związków (kolumna M).",
-    "Czytelniejsza wyszukiwarka i skróty technik analizy.",
-    "Kompaktowy ekran danych emitora.",
-    "Grubość ścianki i automatyczne obliczanie średnicy wewnętrznej.",
-    "Ankieta dotycząca króćców pomiarowych wraz z uwagami.",
-    "Powiększanie zdjęć do 12×."
+    "Zdjęcia emitora: import JPEG z pamięci telefonu, zapis oryginału.",
+    "Nazwy E103-1, E103-2; numeracja zgodna z EmitorsPC."
   ],
   "mandatory": false
 }
